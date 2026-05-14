@@ -1,0 +1,101 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: #e5eef7;
+  background: #07111f;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { min-height: 100%; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #07111f 0%, #0d1b2a 100%);
+}
+button, input, select { font: inherit; }
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 14px;
+  padding: 0.85rem 1rem;
+  background: #00b4d8;
+  color: #04111d;
+  font-weight: 700;
+}
+button.secondary { background: #d8e8f5; }
+button.link { background: transparent; color: #8ccff0; padding: 0; font-weight: 600; }
+button:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.page { max-width: 1200px; margin: 0 auto; padding: 24px 18px 60px; }
+.navbar {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 14px 18px; margin-bottom: 18px; border-radius: 22px;
+  background: rgba(13, 33, 55, 0.8); border: 1px solid rgba(72, 202, 228, 0.15);
+  backdrop-filter: blur(10px);
+}
+.brand { display: flex; flex-direction: column; gap: 2px; }
+.brand strong { font-size: 1.05rem; }
+.brand span { color: #b8c8d8; font-size: 0.9rem; }
+.navlinks { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.navlinks a, .navlinks button {
+  text-decoration: none; color: #e5eef7; background: rgba(7, 17, 31, 0.45);
+  border: 1px solid rgba(72, 202, 228, 0.15); border-radius: 999px; padding: 0.55rem 0.9rem;
+}
+.navlinks a.active { border-color: #00b4d8; color: #00b4d8; }
+
+.hero { margin: 10px 0 24px; }
+.eyebrow { text-transform: uppercase; letter-spacing: 0.18em; color: #48cae4; font-size: 0.8rem; }
+.hero h1 { margin: 0; font-size: clamp(2rem, 4vw, 3.6rem); line-height: 1.05; }
+.sub { color: #b8c8d8; max-width: 72ch; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px; }
+.card {
+  background: rgba(13, 33, 55, 0.9); border: 1px solid rgba(72, 202, 228, 0.15);
+  border-radius: 24px; padding: 18px; box-shadow: 0 12px 36px rgba(0,0,0,0.25);
+}
+.card-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.card h2, .card h3 { margin: 0; }
+.muted { color: #b8c8d8; }
+.small { font-size: 0.9rem; color: #b8c8d8; word-break: break-all; }
+
+.form { display: grid; gap: 12px; }
+.form.inline { grid-template-columns: 1fr auto; align-items: center; }
+input, select {
+  width: 100%; padding: 0.9rem 1rem; border-radius: 14px; border: 1px solid #27405d;
+  background: #07111f; color: #e5eef7;
+}
+input::placeholder { color: #8296ab; }
+textarea { width: 100%; }
+
+.row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+.profile {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 12px; border-radius: 16px; background: rgba(7, 17, 31, 0.55);
+  border: 1px solid rgba(255,255,255,0.06);
+}
+.profile p { margin: 0; color: #b8c8d8; }
+
+.pill { padding: 0.45rem 0.8rem; border-radius: 999px; font-size: 0.85rem; font-weight: 700; }
+.pill.on { background: #06d6a0; color: #031b12; }
+.pill.off { background: #ffb703; color: #281b02; }
+.pill.warn { background: #ffb703; color: #281b02; }
+.pill.good { background: #06d6a0; color: #031b12; }
+.pill.info { background: #48cae4; color: #03151a; }
+
+.qr {
+  width: 220px; max-width: 100%; background: white; padding: 10px; border-radius: 18px;
+  display: block; margin: 12px 0;
+}
+.codes { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 8px; }
+.codes code, .small code { color: #00b4d8; }
+
+.setupBox, .backup, .panel { margin-top: 18px; padding: 14px; border-radius: 18px; background: rgba(7, 17, 31, 0.45); border: 1px solid rgba(72,202,228,.1); }
+.steps { color: #dbe7f1; }
+.steps li { margin-bottom: 0.55rem; }
+.notice {
+  padding: 12px 14px; border-radius: 16px; background: rgba(72,202,228,.08);
+  border: 1px solid rgba(72,202,228,.15); color: #dbe7f1;
+}
+.stack { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 0; }
+.stack span { padding: 6px 10px; border-radius: 999px; background: rgba(7,17,31,.5); border: 1px solid rgba(72,202,228,.15); color: #b8c8d8; font-size: 0.9rem; }

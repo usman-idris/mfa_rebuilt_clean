@@ -1,0 +1,27 @@
+{
+  "users": [
+    {
+      "id": "c2b3b336-200b-400e-86ab-44b28694fa8b",
+      "name": "John Doe",
+      "email": "utechnologybiz1@gmail.com",
+      "passwordHash": "$2a$12$tt4wE4m.637SRIr6UL3ZMeyz0j09IKcLOjqT08RLSLgV5v1XJv0H.",
+      "createdAt": "2026-05-14T21:45:03.007Z",
+      "updatedAt": "2026-05-14T21:47:53.575Z",
+      "mfaEnabled": true,
+      "mfaMethod": "totp",
+      "mfaSecret": "IZ2EAYSCKJFSQZSLLMQSC4L5KQTGK6S6",
+      "mfaTempSecret": null,
+      "mfaBackupCodesHash": [
+        "$2a$10$KvflOGoi1ApIR3tw4.fqIeDxBiDzs3BnAhhj.FNZpb8fh0f5aR87u",
+        "$2a$10$qRKwCyUEJhxfstvOnJLr/.zqK.LRVZNnfSpaEnylqiN2WK8DInqza",
+        "$2a$10$cKDxlfEVuKQL.cIafle1RepYJOhJ.5.Ws3pfbXF0yNIPH0eoul.Qq",
+        "$2a$10$WAtNzig9KtXYT8ltZZaOHedRXbTYLa3941RO98Y4W1bET09CSYbHC",
+        "$2a$10$8uHPuvkRuwie52s04uxrbOFQJLGEOnn0Wb5zbiLU2r7gDIyG2NkFi",
+        "$2a$10$KELbx2Xzg3D.ub6X.MVXu.0Qvbt7bi5zworPdve4qzyv0VKWmocnK",
+        "$2a$10$X31GbUdV2I/KA8cOro0tOuz603AnsD5FkXjOyyQ/QoC89ODN/Y7IG",
+        "$2a$10$DMrloP2QzM3RQVNbPPGXJOwTzRm3MBkwHCx9ssKgV/Nsm/76vckUy"
+      ],
+      "refreshTokens": []
+    }
+  ]
+}
