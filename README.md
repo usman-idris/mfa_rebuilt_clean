@@ -187,3 +187,7 @@ Run `npm run build` from `frontend/` to check the frontend build. To smoke-test 
 ## ⚠️ Disclaimer
 
 This demo is intended for learning and prototyping MFA flows. It is not production-ready and should not be used as-is in a secure production environment.
+
+## License
+
+The original project code is available under the [MIT License](LICENSE). Third-party dependencies retain their respective licenses.
