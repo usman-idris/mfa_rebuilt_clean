@@ -137,7 +137,7 @@ npm run dev
 
 ## 📌 Notes
 
-- User data is stored in `backend/data/users.json` for demo purposes.
+- The backend creates `backend/data/users.json` on first use. Git ignores this local file. Use disposable accounts and start fresh if you used an older checkout.
 - The backend supports both TOTP and email OTP for flexible MFA.
 - Backup codes are included to help recover access if an authenticator app is unavailable.
 
@@ -149,7 +149,7 @@ From `backend/`:
 
 ```bash
 npm run dev    # run with nodemon
-npm start      # run production server
+npm start      # run the local backend
 ```
 
 ## 📂 Frontend Scripts
@@ -172,7 +172,7 @@ Feel free to open an issue or submit a pull request to improve the demo, add fea
 
 ## Security and demo limits
 
-This repository is a local learning demo, not a production-ready authentication service. It stores user records in a JSON file and includes an unauthenticated debug handler that returns stored user records. Do not add real user data or expose the backend to untrusted networks. Remove or protect that handler before any shared deployment.
+Use this demo on your own machine with disposable accounts. The backend listens on `localhost` and stores account data in a local JSON file. The development email fallback prints one-time codes to the backend terminal.
 
 Generate unique local JWT secrets, configure SMTP only when using email OTP, and do not commit `.env` files or real credentials.
 
@@ -180,10 +180,14 @@ Generate unique local JWT secrets, configure SMTP only when using email OTP, and
 
 ## Testing
 
-No automated test script or test suite is included in the current repository. The frontend provides a Vite build script (`npm run build`); it has not been run during this review.
+Run `npm run build` from `frontend/` to check the frontend build. To smoke-test the demo, register a disposable account, enroll a local authenticator, log out, and sign back in with a fresh TOTP code. Keep the local JSON store and backup codes private.
 
 ---
 
 ## ⚠️ Disclaimer
 
 This demo is intended for learning and prototyping MFA flows. It is not production-ready and should not be used as-is in a secure production environment.
+
+## License
+
+The original project code is available under the [MIT License](LICENSE). Third-party dependencies retain their respective licenses.

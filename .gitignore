@@ -2,6 +2,8 @@ node_modules/
 .env
 backend/node_modules/
 frontend/node_modules/
-backend/data/*.lock
+/backend/data/*.lock
+/backend/data/users.json
+/backend/backend/data/
 frontend/dist/
 .DS_Store

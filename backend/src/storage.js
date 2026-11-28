@@ -1,9 +1,9 @@
 import fs from 'fs';
-import path from 'path';
+import { fileURLToPath } from 'url';
 import crypto from 'crypto';
 
-const dataDir = path.resolve('backend/data');
-const filePath = path.join(dataDir, 'users.json');
+const dataDir = fileURLToPath(new URL('../data/', import.meta.url));
+const filePath = fileURLToPath(new URL('../data/users.json', import.meta.url));
 
 function ensureFile() {
   if (!fs.existsSync(dataDir)) fs.mkdirSync(dataDir, { recursive: true });
@@ -23,18 +23,13 @@ function saveDb(db) {
 
 function publicUser(user) {
   if (!user) return null;
-  const { passwordHash, refreshTokens, mfaTempSecret, mfaBackupCodesHash, ...safe } = user;
-  return safe;
+  const { id, name, email, createdAt, updatedAt, mfaEnabled, mfaMethod } = user;
+  return { id, name, email, createdAt, updatedAt, mfaEnabled, mfaMethod };
 }
 
 export const storage = {
   reset() {
     saveDb({ users: [] });
-  },
-
-  listUsers() {
-    const db = loadDb();
-    return db.users.map(publicUser);
   },
 
   getUserByEmail(email) {
