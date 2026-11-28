@@ -1,7 +1,5 @@
 # MFA Demo Project
 
-[![Node](https://img.shields.io/badge/node-%3E%3D18-brightgreen?logo=node.js&logoColor=white)](https://nodejs.org/) [![React](https://img.shields.io/badge/react-18.3.1-61DAFB?logo=react&logoColor=white)](https://react.dev/) [![Vite](https://img.shields.io/badge/vite-6.0.5-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/) [![Express](https://img.shields.io/badge/express-4.21.2-black?logo=express)](https://expressjs.com/)
-
 > A clean, full-stack multi-factor authentication (MFA) demo built with React, Vite, Express, JWT, TOTP, and email OTP fallback.
 
 ---
@@ -53,7 +51,7 @@ This repository contains a working MFA demo with:
 
 ### Prerequisites
 
-- Node.js 18+ or later
+- Node.js 22 or 24 (tested on Node.js 24)
 - npm
 
 ### 1. Configure backend environment
