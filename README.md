@@ -1,6 +1,6 @@
 # MFA Demo Project
 
-[![Demo](https://img.shields.io/badge/demo-local-brightgreen)](http://localhost:5173) [![Node](https://img.shields.io/badge/node-%3E%3D18-brightgreen?logo=node.js&logoColor=white)](https://nodejs.org/) [![React](https://img.shields.io/badge/react-18.3.1-61DAFB?logo=react&logoColor=white)](https://react.dev/) [![Vite](https://img.shields.io/badge/vite-6.0.5-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/) [![Express](https://img.shields.io/badge/express-4.21.2-black?logo=express)](https://expressjs.com/)
+[![Node](https://img.shields.io/badge/node-%3E%3D18-brightgreen?logo=node.js&logoColor=white)](https://nodejs.org/) [![React](https://img.shields.io/badge/react-18.3.1-61DAFB?logo=react&logoColor=white)](https://react.dev/) [![Vite](https://img.shields.io/badge/vite-6.0.5-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/) [![Express](https://img.shields.io/badge/express-4.21.2-black?logo=express)](https://expressjs.com/)
 
 > A clean, full-stack multi-factor authentication (MFA) demo built with React, Vite, Express, JWT, TOTP, and email OTP fallback.
 
@@ -11,7 +11,7 @@
 This repository contains a working MFA demo with:
 
 - User registration and login flows
-- Password hashing using `bcryptjs`
+- Password hashing with `bcryptjs`
 - JWT access + refresh token authentication
 - TOTP MFA setup via QR code
 - Email OTP fallback authentication
@@ -62,7 +62,10 @@ Copy the example env file and update the values:
 
 ```bash
 cd backend
-copy .env.example .env
+cp .env.example .env
+
+# Windows PowerShell alternative:
+# Copy-Item .env.example .env
 ```
 
 Example `.env` contents:
@@ -87,14 +90,14 @@ Install backend dependencies:
 
 ```bash
 cd backend
-npm install
+npm ci
 ```
 
 Install frontend dependencies:
 
 ```bash
 cd ../frontend
-npm install
+npm ci
 ```
 
 ### 3. Run the application
@@ -164,6 +167,20 @@ npm run preview # preview production build
 ## 💬 Contribution
 
 Feel free to open an issue or submit a pull request to improve the demo, add features, or harden the authentication flow.
+
+---
+
+## Security and demo limits
+
+This repository is a local learning demo, not a production-ready authentication service. It stores user records in a JSON file and includes an unauthenticated debug handler that returns stored user records. Do not add real user data or expose the backend to untrusted networks. Remove or protect that handler before any shared deployment.
+
+Generate unique local JWT secrets, configure SMTP only when using email OTP, and do not commit `.env` files or real credentials.
+
+---
+
+## Testing
+
+No automated test script or test suite is included in the current repository. The frontend provides a Vite build script (`npm run build`); it has not been run during this review.
 
 ---
 
