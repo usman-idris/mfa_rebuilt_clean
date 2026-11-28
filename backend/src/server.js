@@ -328,10 +328,6 @@ app.get('/api/auth/me', authRequired, (req, res) => {
   res.json({ user: sanitizeUser(user) });
 });
 
-app.get('/api/debug/users', (req, res) => {
-  res.json({ users: storage.listUsers() });
-});
-
-app.listen(PORT, () => {
+app.listen(PORT, 'localhost', () => {
   console.log(`MFA Demo API running on http://localhost:${PORT}`);
 });
